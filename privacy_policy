@@ -1,0 +1,48 @@
+67 Shake – Privacy Policy
+
+Last updated: May 15, 2026
+
+Overview
+
+67 Shake ("the Extension") is a Chrome browser extension that triggers a visual and audio effect when the user types the sequence "6" then "7" on any webpage. This Privacy Policy explains what the Extension does and does not do with respect to user data.
+
+The short version: we collect absolutely nothing. There is no "we." It's just two hands.
+
+Data Collection
+
+67 Shake does not collect, store, transmit, sell, share, or process any personal data whatsoever. The Extension has no servers, no database, no analytics, no tracking, and no backend of any kind.
+
+Specifically, the Extension does not collect:
+
+Keystrokes or typing history
+Browsing history or visited URLs
+Personal information of any kind
+Device identifiers
+IP addresses
+Cookies or local storage data
+Any usage statistics or telemetry
+How the Extension Works
+
+The Extension listens for keyboard events locally within your browser tab to detect when the characters "6" and "7" are typed in sequence. This processing happens entirely on your device, within your browser, in real time. No keystroke data is recorded, logged, or transmitted anywhere. Once the sequence is detected, the effect plays and the Extension immediately forgets it happened.
+
+The Extension uses your device's built-in Web Speech API to produce audio. This is a browser-native feature — no audio is recorded, captured, or sent anywhere.
+
+Third-Party Services
+
+67 Shake does not integrate with, communicate with, or share data with any third-party service, API, or external server.
+
+Permissions
+
+The Extension uses content scripts injected into webpages to listen for keyboard events. This is the minimum access required for the Extension to function. These scripts operate entirely locally and do not exfiltrate any information.
+
+Children's Privacy
+
+67 Shake does not knowingly collect data from anyone, including children under the age of 13. There is no data collection of any kind.
+
+Changes to This Policy
+
+If the Extension is ever updated in a way that affects data practices, this Privacy Policy will be updated accordingly and the "Last updated" date will reflect the change.
+
+Contact
+
+If you have questions about this Privacy Policy, you can reach the developer at: kenneth.ngai@ddsmedia.co
